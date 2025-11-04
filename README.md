@@ -1,16 +1,15 @@
-## Hi there 👋
+## 🚀 Latest Open Source Release
 
-<!--
-**anwaarulhaque/anwaarulhaque** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### [@utho-community/object-storage](https://www.npmjs.com/package/@utho-community/object-storage)
+A lightweight and secure object storage integration plugin for Node.js and TypeScript.
 
-Here are some ideas to get you started:
+🔧 **Highlights**
+- Built using Node.js, TypeScript, and Jest  
+- Automated testing and CI/CD setup  
+- Published on npm under the Utho Community scope  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📦 **NPM Link:**  
+[https://www.npmjs.com/package/@utho-community/object-storage](https://www.npmjs.com/package/@utho-community/object-storage)
+
+🌐 **GitHub Repo:**  
+[https://github.com/utho-community/object-storage](https://github.com/utho-community/object-storage)
